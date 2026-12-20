@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CadenceLock</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>CadenceLock</h1>
+            <p>Keystroke Rhythm Authentication</p>
+        </header>
+
+        <section class="card">
+
+            <h2 id="modeTitle">Enrollment Mode</h2>
+
+            <p id="description">
+                Enter your passphrase three times to register your typing rhythm.
+            </p>
+
+            <form id="authForm">
+
+                <label for="passphrase">Enter Passphrase</label>
+
+                <input
+                    type="text"
+                    id="passphrase"
+                    autocomplete="off"
+                    placeholder="Type your passphrase..."
+                    required
+                >
+
+                <button type="submit" id="submitBtn">
+                    Submit Attempt
+                </button>
+
+            </form>
+
+            <p id="progress">Enrollment: 0 / 3</p>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="settings">
+
+                <label for="tolerance">
+                    Tolerance: <output id="toleranceValue">30%</output>
+                </label>
+
+                <input
+                    type="range"
+                    id="tolerance"
+                    min="5"
+                    max="100"
+                    value="30"
+                >
+
+            </div>
+
+            <div class="result">
+
+                <h3 id="status">Waiting for input...</h3>
+
+                <p id="score">Similarity: --</p>
+
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Live Cadence Comparison</h2>
+
+            <div id="cadenceBars"></div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Attempt History</h2>
+
+            <ul id="history"></ul>
+
+        </section>
+
+        <button id="resetBtn" class="reset">
+            Reset Profile
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

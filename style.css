@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #38bdf8;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #475569;
+    border-radius: 7px;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    outline: 2px solid #38bdf8;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #0284c7;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+#progress {
+    margin-top: 20px;
+}
+
+.progress-container {
+    height: 10px;
+    background: #475569;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: #22c55e;
+    transition: width 0.3s;
+}
+
+.settings {
+    margin-top: 25px;
+}
+
+input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#status {
+    color: #38bdf8;
+}
+
+#score {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+#cadenceBars {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: end;
+}
+
+.bar-item {
+    text-align: center;
+    font-size: 11px;
+}
+
+.bar {
+    width: 15px;
+    background: #38bdf8;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    transition: height 0.2s;
+}
+
+.bar.mismatch {
+    background: #ef4444;
+}
+
+.bar.match {
+    background: #22c55e;
+}
+
+#history {
+    padding-left: 20px;
+    line-height: 2;
+}
+
+.reset {
+    background: #dc2626;
+    margin-bottom: 30px;
+}
+
+@media(max-width: 500px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+}
