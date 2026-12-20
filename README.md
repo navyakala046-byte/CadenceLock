@@ -59,6 +59,19 @@ The tolerance slider controls the maximum permitted percentage error.
 ## 📸 Screenshots
 
 Screenshots of the working application will be added here.
+## 📸 Project Screenshots
+
+### 1. Enrollment Interface
+![Enrollment](Screenshot%202026-12-20%20115037.png)
+
+### 2. Enrollment Progress
+![Progress](Screenshot%202026-12-20%20115111.png)
+
+### 3. Authentication Interface
+![Authentication](Screenshot%202026-12-20%20115130.png)
+
+### 4. Verification Results
+![Verification](Screenshot%202026-12-20%20115137.png)
 
 ## 👩‍💻 Author
 
